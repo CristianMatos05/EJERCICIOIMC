@@ -8,10 +8,7 @@
         {
             InitializeComponent();
 
-            PesoEntry.Text = string.Empty;
-            EstaturaEntry.Text = string.Empty;
-            ImcLabel.Text = string.Empty;
-            SituacionNutricionalLabel.Text = string.Empty;
+            Limpiarimformacion();
 
         }
 
@@ -26,11 +23,16 @@
 
         private void OnLimpiarButtonClicked(object sender, EventArgs e)
         {
+            Limpiarimformacion();
+
+        }
+
+        private void Limpiarimformacion()
+        {
             PesoEntry.Text = string.Empty;
             EstaturaEntry.Text = string.Empty;
             ImcLabel.Text = string.Empty;
             SituacionNutricionalLabel.Text = string.Empty;
-
         }
 
         private decimal IndiceDeMasaCorporal(decimal peso, decimal estatura)
