@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Imc.Gui.MainPage"
+             Title="INDICE DE MASA CORPORAL"
+             Shell.BackgroundColor="#512BD4"
+             Shell.TitleColor="White"
+             
+             >
+
+    <ScrollView>
+
+
+
+        <VerticalStackLayout
+        Margin="24"
+        Spacing="24"   
+        >
+
+            <Border
+              Padding="16"
+              Stroke="LightGray" 
+              StrokeThickness="3"
+            >
+
+                <VerticalStackLayout
+                
+                  Spacing="8"
+  
+                >
+
+                  <Label
+                    Text="PESO EN KILOGRAMOS"
+                    FontSize="Small"
+                   />
+
+                    <Entry
+                     FontSize="Small"
+                     x:Name="PesoEntry"
+                    />
+
+                    <Label
+                     Text="ESTATURA EN METROS" 
+                     FontSize="Small"
+                    />
+                    
+                    <Entry
+                     FontSize="Small" 
+                     x:Name="EstaturaEntry"
+                     />
+
+
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <HorizontalStackLayout
+             Spacing="16"
+             HorizontalOptions="Center"   
+            >
+
+                <Button
+                  Text="CALCULA"
+                  FontSize="Small" 
+                  Clicked="OnCalcularButtonClicked"    
+                />
+
+                <Button
+                  Text="LIMPIAR"
+                  FontSize="Small"
+                  Clicked="OnLimpiarButtonClicked"
+                 />
+
+            </HorizontalStackLayout>
+
+            <Border
+            
+            Stroke="LightGray"
+            Padding="16">
+
+                <Border.StrokeShape>
+
+                    <RoundRectangle CornerRadius="10" />
+
+                </Border.StrokeShape>
+
+
+                <VerticalStackLayout
+                Spacing="4"
+                >
+                    <Label
+                    Text="EL IMC DE LA PERSONA ES:"
+                    FontSize="Small"
+                   />
+
+                    <Label
+                   Text="24.1234"
+                   FontSize="Medium"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   x:Name="ImcLabel"
+                   
+                    
+                  />
+
+                    <Label
+                 Text="LA SITUACION DE NUTRICION DE LA PERSONA ES: "
+                    FontSize="Small"
+                 />
+
+                    <Label
+                   Text="PESO NORMAL"
+                    FontSize="Medium"
+                    FontAttributes="Bold"
+                    HorizontalOptions="Center"
+                    x:Name="SituacionNutricionalLabel"
+                    
+                    
+                    
+                   />
+
+
+
+
+
+                </VerticalStackLayout>
+
+
+            </Border>
+
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
