@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IndiceDeMasaCorporal.Consol
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Imc.Gui", "Imc.Gui\Imc.Gui.csproj", "{47EB0399-EC6E-4BC0-AE49-5D17454D8C54}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Imc.Model", "Imc.Model\Imc.Model.csproj", "{EB835CC1-1AD8-4AC7-8669-3EFA2BBE9FEA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -22,6 +24,10 @@ Global
 		{47EB0399-EC6E-4BC0-AE49-5D17454D8C54}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
 		{47EB0399-EC6E-4BC0-AE49-5D17454D8C54}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{47EB0399-EC6E-4BC0-AE49-5D17454D8C54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB835CC1-1AD8-4AC7-8669-3EFA2BBE9FEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB835CC1-1AD8-4AC7-8669-3EFA2BBE9FEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB835CC1-1AD8-4AC7-8669-3EFA2BBE9FEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB835CC1-1AD8-4AC7-8669-3EFA2BBE9FEA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
